@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dpkg -l)",
+      "Bash(pkg-config *)",
+      "Bash(g++ *)",
+      "Bash(apt-get update *)",
+      "Bash(apt-get install *)",
+      "Bash(sudo apt-get update)",
+      "Bash(sudo apt-get install -y libpng-dev)",
+      "Bash(wget *)",
+      "Bash(convert *)",
+      "Bash(./png_to_ascii *)",
+      "Bash(curl -s http://localhost:8080)",
+      "Bash(./png_to_ascii_app_fixed *)",
+      "Bash(curl -s -X POST -F \"image=@test_gradient.png\" http://localhost:8080/convert)",
+      "Bash(pkill *)"
+    ]
+  }
+}
